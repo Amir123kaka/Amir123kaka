@@ -10,7 +10,6 @@
 - در حال یادگیری: TypeScript, PostgreSQL, Docker
 
 ## پروژه‌های شاخص
-- **[Digital_Clock]https://github.com/Amir123kaka/Digital_Clock**: ساعت دیجیتال مدرن با HTML/CSS/JS
 - **[Donate-Page]https://github.com/Amir123kaka/Donate-Page**: صفحه دونیت با JavaScript
 
 ## راه‌های ارتباطی
