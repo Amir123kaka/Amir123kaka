@@ -11,6 +11,7 @@
 
 ## پروژه‌های شاخص
 - **[Donate-Page]https://github.com/Amir123kaka/Donate-Page**: صفحه دونیت با JavaScript
+- **[fastjob]https://fastjob-g4pw.onrender.com/**: سایت پروژه یابی فستجاب با Django HTML CSS JS
 
 ## راه‌های ارتباطی
 - ایمیل: amirtaharamezanzadeh9@gmail.com
